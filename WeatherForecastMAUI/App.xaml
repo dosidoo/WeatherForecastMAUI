@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+
+<Application xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="WeatherForecastMAUI.App">
+    <Application.Resources>
+        <ResourceDictionary>
+            
+            <x:String x:Key="OpenWeatherApiKey">430e249639b0efd561dab0d6594ae215</x:String>
+            
+            <Style x:Key="Headline" TargetType="Label">
+                <Setter Property="FontSize" Value="32" />
+                <Setter Property="FontAttributes" Value="Bold" />
+            </Style>
+
+            <Style x:Key="SubHeadline" TargetType="Label">
+                <Setter Property="FontSize" Value="18" />
+                <Setter Property="TextColor" Value="Gray" />
+            </Style>
+
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>
