@@ -1,0 +1,17 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="WeatherForecastMAUI.ForecastDetailPage"
+             Title="{Binding Date}">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+            <Label Text="{Binding City}" FontSize="24" FontAttributes="Bold" />
+            <Image Source="{Binding IconUrl}" HeightRequest="100" WidthRequest="100" />
+            <Label Text="{Binding Description}" FontSize="20" />
+            <Label Text="{Binding Temperature, StringFormat='Temp: {0} °C'}" FontSize="18" />
+            <Label Text="{Binding TempMin, StringFormat='Min: {0} °C'}" FontSize="18" />
+            <Label Text="{Binding TempMax, StringFormat='Max: {0} °C'}" FontSize="18" />
+            <Label Text="{Binding WindSpeed, StringFormat='Vind: {0} m/s'}" FontSize="18" />
+            <Label Text="{Binding Humidity, StringFormat='Fuktighet: {0}%'}" FontSize="18" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

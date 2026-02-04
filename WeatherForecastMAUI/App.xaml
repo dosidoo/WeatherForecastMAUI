@@ -5,7 +5,6 @@
              x:Class="WeatherForecastMAUI.App">
     <Application.Resources>
         <ResourceDictionary>
-            
             <x:String x:Key="OpenWeatherApiKey">430e249639b0efd561dab0d6594ae215</x:String>
             
             <Style x:Key="Headline" TargetType="Label">
@@ -17,7 +16,6 @@
                 <Setter Property="FontSize" Value="18" />
                 <Setter Property="TextColor" Value="Gray" />
             </Style>
-
         </ResourceDictionary>
     </Application.Resources>
 </Application>

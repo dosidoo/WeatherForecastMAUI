@@ -68,4 +68,16 @@
 	  <Folder Include="Resources\Styles\" />
 	</ItemGroup>
 
+	<ItemGroup>
+	  <Compile Update="ForecastDetailPage.xaml.cs">
+	    <DependentUpon>ForecastDetailPage.xaml</DependentUpon>
+	  </Compile>
+	</ItemGroup>
+
+	<ItemGroup>
+	  <MauiXaml Update="ForecastDetailPage.xaml">
+	    <Generator>MSBuild:Compile</Generator>
+	  </MauiXaml>
+	</ItemGroup>
+
 </Project>

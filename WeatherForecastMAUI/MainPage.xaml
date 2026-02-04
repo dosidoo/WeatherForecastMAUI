@@ -3,23 +3,36 @@
     xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
     xmlns:vm="clr-namespace:WeatherForecastMAUI.ViewModels"
-    x:Class="WeatherForecastMAUI.MainPage">
+    x:Class="WeatherForecastMAUI.MainPage"
+    Title="VäderPrognos">
 
     <ContentPage.BindingContext>
         <vm:MainViewModel />
     </ContentPage.BindingContext>
 
     <VerticalStackLayout Padding="20" Spacing="15">
-
-        <Entry Placeholder="Ange stad" Text="{Binding City}" />
-
-        <Button Text="Hämta väder" Command="{Binding GetWeatherCommand}" />
-
-        <Label Text="{Binding Forecast.City}" FontSize="20" />
-        <Label Text="{Binding Forecast.Description}"/>
-        <Label Text="{Binding Forecast.Temperature, StringFormat='{}{0} °C'}" FontSize="24" />
-
+        <Entry Placeholder="Ange en stad" Text="{Binding City}" />
+        <Button Text="Hämta Väderprognosen" Command="{Binding GetWeatherCommand}" />
         <Label Text="{Binding Error}" TextColor="Red" />
 
+        <CollectionView ItemsSource="{Binding Forecast.Daily}" SelectionMode="Single" SelectedItem="{Binding SelectedForecast, Mode=TwoWay}">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Frame CornerRadius="10"
+                           Padding="10"
+                           Margin="0,5"
+                           BackgroundColor="Gray"
+                           BorderColor="AliceBlue">
+                        <VerticalStackLayout>
+                            <Label Text="{Binding Date}" FontSize="18" FontAttributes="Bold" />
+                            <Label Text="{Binding Description}" FontSize="16" />
+                            <Label Text="{Binding Temperature, StringFormat='{}{0} °C'}"
+                                   FontSize="24"
+                                   FontAttributes="Bold" />
+                        </VerticalStackLayout>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
     </VerticalStackLayout>
 </ContentPage>

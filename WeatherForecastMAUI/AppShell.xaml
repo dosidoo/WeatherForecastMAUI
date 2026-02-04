@@ -7,7 +7,8 @@
     xmlns:local="clr-namespace:WeatherForecastMAUI"
     Title="WeatherForecastMAUI">
     <ShellContent
-        Title="Todays Weather"
-        ContentTemplate="{DataTemplate local:MainPage}"
-        Route="MainPage" />
+        Title="Weather Page" ContentTemplate="{DataTemplate local:MainPage}" Route="MainPage" />
+
+    <ShellContent 
+       Title="Detail Page" Route="ForecastDetailPage" ContentTemplate="{DataTemplate local:ForecastDetailPage}" />
 </Shell>
